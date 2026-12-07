@@ -1,0 +1,51 @@
+{
+  "Name": "Routing",
+  "GlobalProxy": "true",
+  "UseChunkFiles": "true",
+  "RemoteDNSType": "DoH3",
+  "RemoteDNSDomain": "https://dns.quad9.net/dns-query",
+  "RemoteDNSIP": "9.9.9.9",
+  "DomesticDNSType": "DoH",
+  "DomesticDNSDomain": "https://common.dot.dns.yandex.net/dns-query",
+  "DomesticDNSIP": "77.88.8.8",
+  "Geoipurl": "https://cdn.jsdelivr.net/gh/pincetgore/PinRouting@e86f66efbda4278b414f4a10f9fd384d8d179641/geoip.dat",
+  "Geositeurl": "https://cdn.jsdelivr.net/gh/pincetgore/PinRouting@e86f66efbda4278b414f4a10f9fd384d8d179641/geosite.dat",
+  "LastUpdated": "1796635061",
+  "DnsHosts": {
+    "lkfl2.nalog.ru": "213.24.64.175",
+    "lknpd.nalog.ru": "213.24.64.181"
+  },
+  "RouteOrder": "block-proxy-direct",
+  "DirectSites": [
+    "geosite:private",
+    "geosite:apple-push",
+    "geosite:android-push",
+    "geosite:apple-update",
+    "geosite:google-play",
+    "geosite:category-ru",
+    "geosite:whitelist",
+    "geosite:domains-geo-detect",
+    "geosite:twitch",
+    "geosite:pinterest"
+  ],
+  "DirectIp": [
+    "geoip:private",
+    "geoip:direct"
+  ],
+  "ProxySites": [
+    "geosite:category-geoblock-ru",
+    "geosite:github",
+    "geosite:youtube",
+    "geosite:telegram",
+    "geosite:instagram",
+    "geosite:twitter"
+  ],
+  "ProxyIp": [],
+  "BlockSites": [
+    "geosite:torrent",
+    "geosite:category-ads"
+  ],
+  "BlockIp": [],
+  "DomainStrategy": "IPIfNonMatch",
+  "FakeDNS": "false"
+}
