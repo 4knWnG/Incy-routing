@@ -1,5 +1,5 @@
 {
-  "Name": "Routing",
+  "Name": "PinRouting",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
   "RemoteDNSType": "DoH3",
@@ -38,9 +38,7 @@
     "geosite:youtube",
     "geosite:telegram",
     "geosite:instagram",
-    "geosite:twitter",
-    "geosite:discord"
-    "geosite:discord",
+    "geosite:twitter"
   ],
   "ProxyIp": [],
   "BlockSites": [
