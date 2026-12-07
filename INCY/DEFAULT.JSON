@@ -39,11 +39,8 @@
     "geosite:telegram",
     "geosite:instagram",
     "geosite:twitter",
-<<<<<<< HEAD:INCY/DEFAULT.JSON
     "geosite:discord"
-=======
     "geosite:discord",
->>>>>>> dfbc5c058fa2c60643bcfff425c19ff01e1a06be:default.json
   ],
   "ProxyIp": [],
   "BlockSites": [
