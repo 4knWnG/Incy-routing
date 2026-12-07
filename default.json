@@ -38,7 +38,8 @@
     "geosite:youtube",
     "geosite:telegram",
     "geosite:instagram",
-    "geosite:twitter"
+    "geosite:twitter",
+    "geosite:discord",
   ],
   "ProxyIp": [],
   "BlockSites": [
